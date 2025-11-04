@@ -105,6 +105,15 @@ resetPassword(data: { email: string; otp: string; newPassword: string }): Observ
   getEquipments(): Observable<number> {
     return this.http.get<number>(`${this.serverName}/api/equipment`);
   }
+  getHospitalCount(): Observable<number> {
+    return this.http.get<number>(`${this.serverName}/api/hospital`);
+  }
+  getOrderCount(): Observable<number> {
+    return this.http.get<number>(`${this.serverName}/api/order`);
+  }
+  getMaintenanceCount(): Observable<number> {
+    return this.http.get<number>(`${this.serverName}/api/maintenance`);
+  }
   
 }
  

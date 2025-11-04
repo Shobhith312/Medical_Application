@@ -90,5 +90,8 @@ public class OrderService {
             }
             return count;
     }
+    public Integer getOrderCount() {
+        return orderRepository.findAll().size();
+    }
 
 }

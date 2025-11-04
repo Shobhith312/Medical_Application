@@ -9,7 +9,7 @@
       <div class="d-flex gap-3 align-items-center flex-wrap">
         <!-- Hospital Name -->
         <div class="flex-fill">
-          <label for="name" class="form-label fw-semibold small">Hospital Name</label>
+          <label for="name" class="form-label fw-semibold small">Hospital Name<span class="text-danger">*</span></label>
           <input id="name" formControlName="name" type="text" class="form-control form-control-sm rounded-3"
             placeholder="Enter hospital name" />
           <div *ngIf="itemForm.get('name')?.touched && itemForm.get('name')?.invalid" class="text-danger mt-1 small">
@@ -21,7 +21,7 @@
  
         <!-- Location -->
         <div class="flex-fill">
-          <label for="location" class="form-label fw-semibold small">Location</label>
+          <label for="location" class="form-label fw-semibold small">Location<span class="text-danger">*</span></label>
           <input id="location" formControlName="location" type="text" class="form-control form-control-sm rounded-3"
             placeholder="Enter location" />
           <div *ngIf="itemForm.get('location')?.touched && itemForm.get('location')?.invalid" class="text-danger mt-1 small">
@@ -116,12 +116,12 @@
             </div>
             <div class="modal-body small">
               <div class="mb-3">
-                <label for="name" class="form-label fw-semibold">Equipment Name</label>
+                <label for="name" class="form-label fw-semibold">Equipment Name<span class="text-danger">*</span></label>
                 <input id="name" formControlName="name" type="text" class="form-control form-control-sm rounded-3"
                   placeholder="Enter equipment name" />
               </div>
               <div class="mb-3">
-                <label for="description" class="form-label fw-semibold">Description</label>
+                <label for="description" class="form-label fw-semibold">Description<span class="text-danger">*</span></label>
                 <input id="description" formControlName="description" type="text"
                   class="form-control form-control-sm rounded-3" placeholder="Enter description" />
               </div>
@@ -137,6 +137,5 @@
         </div>
       </div>
     </div>
- 
   </div>
 </div>

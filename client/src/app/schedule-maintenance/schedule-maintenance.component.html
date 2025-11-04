@@ -6,7 +6,7 @@
   <form [formGroup]="itemForm" (ngSubmit)="onSubmit()">
     <div class="row">
       <div class="col-md-6 mb-3">
-        <label class="form-label">Hospitals</label>
+        <label class="form-label">Hospitals<span class="text-danger">*</span></label>
         <select
           class="form-control form-select"
           formControlName="hospitalId"
@@ -32,7 +32,7 @@
       </div>
 
       <div class="col-md-6 mb-3">
-        <label class="form-label">Scheduled Date</label>
+        <label class="form-label">Scheduled Date<span class="text-danger">*</span></label>
         <input
           type="date"
           class="form-control"
@@ -53,7 +53,7 @@
 
     <div class="row">
       <div class="col-md-6 mb-3">
-        <label class="form-label">Equipment</label>
+        <label class="form-label">Equipment<span class="text-danger">*</span></label>
         <select
           class="form-control form-select"
           formControlName="equipmentId"
@@ -88,7 +88,7 @@
     </div>
 
     <div class="mb-3">
-      <label class="form-label">Description</label>
+      <label class="form-label">Description<span class="text-danger">*</span></label>
       <input
         type="text"
         class="form-control"
@@ -107,7 +107,7 @@
     </div>
 
     <div class="mb-4">
-      <label class="form-label">Status</label>
+      <label class="form-label">Status<span class="text-danger">*</span></label>
       <select class="form-control form-select" formControlName="status">
         <option value="">Choose Status</option>
         <option value="Initiated">Initiated</option>

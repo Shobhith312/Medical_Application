@@ -62,6 +62,9 @@ public ResponseEntity<Maintenance> updateMaintenance(@PathVariable Long maintena
     public ResponseEntity<Integer> getAllTechnicians() {
         return new ResponseEntity<>(maintenanceService.getAllTechnicians(), HttpStatus.OK);
     }
-
+    @GetMapping("/api/maintenance")
+    public ResponseEntity<Integer> getMaintenanceCount() {
+        return new ResponseEntity<>(maintenanceService.getMaintenanceCount(), HttpStatus.OK);
+    }
 
 }

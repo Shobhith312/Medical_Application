@@ -53,6 +53,8 @@ public class SecurityConfig  extends WebSecurityConfigurerAdapter{
             .antMatchers(HttpMethod.PUT, "/api/supplier/**").hasAuthority("SUPPLIER")
             .antMatchers(HttpMethod.PUT, "/api/technician/**").hasAuthority("TECHNICIAN")
             .antMatchers(HttpMethod.OPTIONS, "/**").permitAll()
+            .antMatchers(HttpMethod.GET, "/api/hospital", "/api/order", "/api/maintenance").permitAll()
+            .antMatchers(HttpMethod.GET, "/api/supplier", "/api/equipment", "/api/technician").permitAll()
             .antMatchers("/api/send-otp", "/api/reset-password","/api/verify-otp").permitAll()
             .anyRequest().authenticated()
             .and()

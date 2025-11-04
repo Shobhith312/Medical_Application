@@ -23,6 +23,9 @@ import java.util.UUID;
 import java.util.List;
 
 import javax.validation.Valid;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+
 
 @RestController
 public class HospitalController {
@@ -76,6 +79,11 @@ public class HospitalController {
             return new ResponseEntity<>(HttpStatus.INTERNAL_SERVER_ERROR);
         }
     }
+    @GetMapping("/api/hospital")
+    public ResponseEntity<Integer> getHospitalCount() throws Exception {
+        return new ResponseEntity<>(hospitalService.getAllHospitals().size(),HttpStatus.OK);
+    }
+    
     
 
     // add equipment to the hospital and return the added equipment with status code

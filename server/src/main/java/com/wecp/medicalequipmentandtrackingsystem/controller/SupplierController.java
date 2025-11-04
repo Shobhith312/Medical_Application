@@ -59,6 +59,10 @@ public class SupplierController {
     public ResponseEntity<Integer> getAllSuppliers() {
         return new ResponseEntity<>(orderService.getAllSuppliers(), HttpStatus.OK);
     }
+    @GetMapping("/api/order")
+    public ResponseEntity<Integer> getOrderCount() {
+        return new ResponseEntity<>(orderService.getOrderCount(), HttpStatus.OK);
+    }
 
     @PutMapping("/api/supplier/order/update/{orderId}")
     public ResponseEntity<OrderDTO> updateOrderStatus(@PathVariable Long orderId,@Valid @RequestBody OrderDTO orderDTO) {

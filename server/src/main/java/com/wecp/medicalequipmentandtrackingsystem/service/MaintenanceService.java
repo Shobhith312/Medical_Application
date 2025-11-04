@@ -92,4 +92,7 @@ public class MaintenanceService {
             return count;
             
     }
+    public Integer getMaintenanceCount() {
+        return maintenanceRepository.findAll().size();
+    }
 }

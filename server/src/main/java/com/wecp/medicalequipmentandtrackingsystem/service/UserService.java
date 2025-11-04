@@ -57,7 +57,6 @@ public class UserService implements UserDetailsService {
 public User getUserByUsername(String username)
 {
   
-
   User user = userRepository.findByUsername(username);
   if (user != null && user.getUsername().equals(username)) {
       return user;
@@ -66,7 +65,6 @@ public User getUserByUsername(String username)
   {
     throw new ResourceNotFoundException("Username not found");
   }
-
 }
     @Override
     public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
@@ -78,7 +76,6 @@ public User getUserByUsername(String username)
        throw new UsernameNotFoundException(username+" not found");
      }
     return new org.springframework.security.core.userdetails.User(user.getUsername(), user.getPassword(), Collections.emptyList());
-     
     }
 
     
@@ -88,13 +85,7 @@ public User getUserByUsername(String username)
   }
     public void resetPassword(String email, String otp, String newPassword) {
 
-      
-   
-
       String normalizedEmail = email.trim().toLowerCase();
-  
-    
-  
       User user = userRepository.findByEmail(normalizedEmail);
       if (user == null) {
           throw new RuntimeException("User not found");

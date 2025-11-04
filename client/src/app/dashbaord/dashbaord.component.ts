@@ -17,14 +17,14 @@ export class DashbaordComponent {
   constructor(private http: HttpService){}
 
  ngOnInit(): void {
-  this.http.getAllHospitals().subscribe((data) =>
-    this.countHospitals = data.length
+  this.http.getHospitalCount().subscribe((data) =>
+    this.countHospitals = data
   );
-  this.http.getorders().subscribe((data) =>
-  this.countOrders=data.length
+  this.http.getOrderCount().subscribe((data) =>
+  this.countOrders=data
 );
-this.http.getAllMaintenances().subscribe((data) =>
-this.countServices=data.length);
+this.http.getMaintenanceCount().subscribe((data) =>
+this.countServices=data);
 this.http.getSuppliers().subscribe((data) =>
   this.countSuppliers=data);
 this.http.getTechnicians().subscribe((data) =>
