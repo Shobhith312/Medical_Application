@@ -13,7 +13,6 @@ export class RegistrationComponent
 //doto: complete missing code..
 {
   itemForm : FormGroup;
-  formModel:any={role:null,email:'',password:'',username:''}; 
   showMessage:boolean=false; 
   errorMessage : any;
   responseMessage: any; 
@@ -25,11 +24,7 @@ export class RegistrationComponent
         role: ['',[Validators.required]]
       })
     }
-  
-    ngOnInit(){
-      this.showMessage = false;
-    }
-  
+
   get f(){
    return this.itemForm.controls;
   }
@@ -40,7 +35,7 @@ export class RegistrationComponent
         next: (response) => {
           this.itemForm.reset();
           this.showMessage = true;
-          this.responseMessage = "✅ You have successfully registered!";
+          this.responseMessage = "You have successfully registered!";
           this.errorMessage = null;
 
           setTimeout(() => {

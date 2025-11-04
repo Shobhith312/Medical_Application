@@ -1290,3 +1290,511 @@ Caused by: java.lang.Error: Unresolved compilation problems:
 2025-11-04 02:44:59.906  INFO 4426 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 6 hospitals
 2025-11-04 02:45:04.556  INFO 4426 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
 2025-11-04 02:45:04.560  INFO 4426 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 02:58:07.937  INFO 4426 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 02:58:07.976  INFO 4426 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-27 - Shutdown initiated...
+2025-11-04 02:58:07.992  INFO 4426 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-27 - Shutdown completed.
+2025-11-04 03:38:20.703  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-37-203 with PID 1811 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-04 03:38:20.706  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-04 03:38:20.867  INFO 1811 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-04 03:38:20.868  INFO 1811 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-04 03:38:23.058  INFO 1811 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-04 03:38:23.256  INFO 1811 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 160 ms. Found 5 JPA repository interfaces.
+2025-11-04 03:38:24.637  INFO 1811 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-04 03:38:24.677  INFO 1811 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-04 03:38:24.678  INFO 1811 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-04 03:38:24.779  INFO 1811 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-04 03:38:24.780  INFO 1811 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3910 ms
+2025-11-04 03:38:24.900  INFO 1811 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-04 03:38:25.567  INFO 1811 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-04 03:38:25.584  INFO 1811 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-04 03:38:25.965  INFO 1811 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-04 03:38:26.170  INFO 1811 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-11-04 03:38:26.587  INFO 1811 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-11-04 03:38:26.771  INFO 1811 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-04 03:38:28.049  INFO 1811 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-04 03:38:28.056  INFO 1811 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:38:28.566  WARN 1811 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-04 03:38:28.878  INFO 1811 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1a51c3fa, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6df7890a, org.springframework.security.web.context.SecurityContextPersistenceFilter@57319505, org.springframework.security.web.header.HeaderWriterFilter@53d71508, org.springframework.web.filter.CorsFilter@591e4e8f, org.springframework.security.web.authentication.logout.LogoutFilter@6ddf1147, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@674a8e45, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2bbafcbd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@47f8ed3a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1d33ebb, org.springframework.security.web.session.SessionManagementFilter@45447f60, org.springframework.security.web.access.ExceptionTranslationFilter@302efe0c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@4b55f559]
+2025-11-04 03:38:28.990  INFO 1811 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-04 03:38:29.010  INFO 1811 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-04 03:38:29.017  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 9.667 seconds (JVM running for 10.876)
+2025-11-04 03:39:18.393  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-04 03:39:18.393  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-04 03:39:18.394  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-04 03:39:18.517  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Meghana
+2025-11-04 03:39:18.751  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login successful for username: Meghana
+2025-11-04 03:39:18.964  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:39:19.013  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 03:39:19.018  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 03:39:19.033  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 03:39:19.034  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 03:39:19.047  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:40:31.576  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:40:31.599  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:40:34.799  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:40:34.808  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:41:53.632  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:41:53.641  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:41:55.969  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:41:55.978  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:42:06.429  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:42:06.444  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:42:09.608  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:42:09.617  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:43:44.383  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:43:44.415  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:43:46.389  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:43:46.433  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:44:04.433  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:44:04.440  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:44:07.509  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:44:07.517  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:44:09.606  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:44:09.612  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:25.175  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:25.188  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:30.592  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:30.598  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:31.713  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:31.720  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:33.476  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:33.482  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:35.247  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:35.253  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:38.040  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:38.047  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:39.365  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:39.372  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:47:41.399  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:47:41.406  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:33.455  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:33.461  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:34.776  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:34.783  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:37.548  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:37.554  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:47.131  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:47.137  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:52.097  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:52.103  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:54.940  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:54.946  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:49:57.851  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:49:57.856  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:01.993  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:01.998  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:04.512  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:04.518  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:13.590  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:13.615  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:30.711  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:30.717  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:33.803  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:33.809  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:50:46.379  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:50:46.392  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:51:49.459  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:51:49.468  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:29.246  INFO 1811 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 47 class path changes (0 additions, 47 deletions, 0 modifications)
+2025-11-04 03:52:29.273  INFO 1811 --- [Thread-5] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-04 03:52:29.282  INFO 1811 --- [Thread-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2025-11-04 03:52:29.306  INFO 1811 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:52:29.331  INFO 1811 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-04 03:52:29.359  INFO 1811 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-04 03:52:33.690  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-37-203 with PID 1811 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-04 03:52:33.691  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-04 03:52:33.965  INFO 1811 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-04 03:52:33.996  INFO 1811 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 5 JPA repository interfaces.
+2025-11-04 03:52:34.240  INFO 1811 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-04 03:52:34.247  INFO 1811 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-04 03:52:34.249  INFO 1811 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-04 03:52:34.264  INFO 1811 --- [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
+2025-11-04 03:52:34.264  INFO 1811 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 566 ms
+2025-11-04 03:52:34.290  INFO 1811 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-11-04 03:52:34.318  INFO 1811 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-11-04 03:52:34.318  INFO 1811 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-04 03:52:34.403  INFO 1811 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-04 03:52:34.420  INFO 1811 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-04 03:52:34.757  INFO 1811 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-04 03:52:34.758  INFO 1811 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:52:35.008  WARN 1811 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-04 03:52:35.668  INFO 1811 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6c4c0b4a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@fff1486, org.springframework.security.web.context.SecurityContextPersistenceFilter@7ad22f82, org.springframework.security.web.header.HeaderWriterFilter@59b08da3, org.springframework.web.filter.CorsFilter@603ba8ed, org.springframework.security.web.authentication.logout.LogoutFilter@6aa22316, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@40f6b3e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@68bf4790, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@353f02b1, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@27bf0736, org.springframework.security.web.session.SessionManagementFilter@607a92db, org.springframework.security.web.access.ExceptionTranslationFilter@5eb988c0, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@774610ac]
+2025-11-04 03:52:35.813  INFO 1811 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-04 03:52:35.938  INFO 1811 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-04 03:52:35.945  INFO 1811 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 2.341 seconds (JVM running for 857.803)
+2025-11-04 03:52:35.947  INFO 1811 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-04 03:52:45.245  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-04 03:52:45.246  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-04 03:52:45.247  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-04 03:52:45.305  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:45.319  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:48.468  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:48.474  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:49.456  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:49.461  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:51.591  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:51.595  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:51.633  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 03:52:51.638  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 03:52:51.648  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 03:52:51.649  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 03:52:56.523  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:56.528  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:58.450  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:58.454  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:52:59.756  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:52:59.761  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:53:01.571  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:53:01.588  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:53:03.753  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:53:03.758  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:53:05.235  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:53:05.239  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:53:06.304  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:53:06.308  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 6 hospitals
+2025-11-04 03:53:45.531  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Creating hospital: hospitalnew
+2025-11-04 03:53:45.554  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Hospital created successfully with ID: 7
+2025-11-04 03:53:45.648  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:53:45.652  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 7 hospitals
+2025-11-04 03:53:54.572  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Creating hospital: hospitalnew
+2025-11-04 03:53:54.574 ERROR 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Hospital creation failed: Hospital already exists.
+2025-11-04 03:54:03.117  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Creating hospital: hospitalnew
+2025-11-04 03:54:03.123  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Hospital created successfully with ID: 8
+2025-11-04 03:54:03.219  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:54:03.224  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 03:55:00.055  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 03:55:00.080  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 03:55:00.082  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 03:55:00.091  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 03:55:00.092  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 03:55:00.097  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 03:56:45.581  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltan
+2025-11-04 03:56:45.666  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : User registered successfully: Hiltan
+2025-11-04 03:57:36.510  WARN 1811 --- [http-nio-0.0.0.0-5000-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.wecp.medicalequipmentandtrackingsystem.entitiy.User> com.wecp.medicalequipmentandtrackingsystem.controller.RegisterAndLoginController.registerUser(com.wecp.medicalequipmentandtrackingsystem.dto.UserDTO): [Field error in object 'userDTO' on field 'username': rejected value [H]; codes [Size.userDTO.username,Size.username,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [userDTO.username,username]; arguments []; default message [username],20,4]; default message [Username must be between 4 and 20 characters]] ]
+2025-11-04 03:58:17.828  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltan
+2025-11-04 03:58:17.831  WARN 1811 --- [http-nio-0.0.0.0-5000-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.wecp.medicalequipmentandtrackingsystem.exceptions.UserAlreadyExists: Username already exists]
+2025-11-04 03:58:26.033  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltann
+2025-11-04 03:58:26.114  INFO 1811 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : User registered successfully: Hiltann
+2025-11-04 03:58:55.957  INFO 12826 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-37-203 with PID 12826 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-04 03:58:55.959  INFO 12826 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-04 03:58:55.999  INFO 12826 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-04 03:58:56.000  INFO 12826 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-04 03:58:56.580  INFO 12826 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-04 03:58:56.618  INFO 12826 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 33 ms. Found 5 JPA repository interfaces.
+2025-11-04 03:58:57.099  INFO 12826 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-04 03:58:57.108  INFO 12826 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-04 03:58:57.108  INFO 12826 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-04 03:58:57.147  INFO 12826 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-04 03:58:57.147  INFO 12826 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1141 ms
+2025-11-04 03:58:57.170  INFO 12826 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-04 03:58:57.337  INFO 12826 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-04 03:58:57.343  INFO 12826 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-04 03:58:57.411  INFO 12826 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-04 03:58:57.453  INFO 12826 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-11-04 03:58:57.576  INFO 12826 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-11-04 03:58:57.643  INFO 12826 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-04 03:58:58.205  INFO 12826 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-04 03:58:58.210  INFO 12826 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:58:58.422  WARN 12826 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-04 03:58:58.770  INFO 12826 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7ada3e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4b046c93, org.springframework.security.web.context.SecurityContextPersistenceFilter@5d9c631, org.springframework.security.web.header.HeaderWriterFilter@27bfbd30, org.springframework.web.filter.CorsFilter@50711d1f, org.springframework.security.web.authentication.logout.LogoutFilter@594990d0, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@28edc56c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@d8e9017, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@37747458, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@41b2a96c, org.springframework.security.web.session.SessionManagementFilter@bdde468, org.springframework.security.web.access.ExceptionTranslationFilter@298f5e52, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@16a802a9]
+2025-11-04 03:58:58.883  WARN 12826 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-11-04 03:58:58.898  WARN 12826 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 5000 is already in use
+2025-11-04 03:58:58.901  INFO 12826 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:58:58.903  INFO 12826 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-04 03:58:58.915  INFO 12826 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-04 03:58:58.917  INFO 12826 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-04 03:58:58.927  INFO 12826 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-11-04 03:58:58.938 ERROR 12826 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 5000 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 5000 or configure this application to listen on another port.
+
+2025-11-04 03:59:39.788  INFO 13298 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-37-203 with PID 13298 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-04 03:59:39.790  INFO 13298 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-04 03:59:39.873  INFO 13298 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-04 03:59:39.874  INFO 13298 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-04 03:59:40.433  INFO 13298 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-04 03:59:40.469  INFO 13298 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 5 JPA repository interfaces.
+2025-11-04 03:59:40.869  INFO 13298 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-04 03:59:40.875  INFO 13298 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-04 03:59:40.875  INFO 13298 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-04 03:59:40.913  INFO 13298 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-04 03:59:40.913  INFO 13298 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1038 ms
+2025-11-04 03:59:40.941  INFO 13298 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-04 03:59:41.111  INFO 13298 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-04 03:59:41.118  INFO 13298 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-04 03:59:41.205  INFO 13298 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-04 03:59:41.277  INFO 13298 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-11-04 03:59:41.374  INFO 13298 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-11-04 03:59:41.444  INFO 13298 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-04 03:59:41.878  INFO 13298 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-04 03:59:41.883  INFO 13298 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-04 03:59:42.113  WARN 13298 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-04 03:59:42.403  INFO 13298 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2dac03b9, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@485f4380, org.springframework.security.web.context.SecurityContextPersistenceFilter@5df902b9, org.springframework.security.web.header.HeaderWriterFilter@6ee968fc, org.springframework.web.filter.CorsFilter@7f30f8e9, org.springframework.security.web.authentication.logout.LogoutFilter@5a2a7640, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@359e7419, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@432b72c0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@53c8e6a6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4a16a3f8, org.springframework.security.web.session.SessionManagementFilter@70ec25b4, org.springframework.security.web.access.ExceptionTranslationFilter@67231d56, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@bd3ffb6]
+2025-11-04 03:59:42.554  INFO 13298 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-04 03:59:42.573  INFO 13298 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-04 03:59:42.582  INFO 13298 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 3.086 seconds (JVM running for 3.429)
+2025-11-04 04:00:14.840  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-04 04:00:14.841  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-04 04:00:14.842  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-04 04:00:14.960  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltan
+2025-11-04 04:00:15.047  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.wecp.medicalequipmentandtrackingsystem.exceptions.UserAlreadyExists: Username already exists]
+2025-11-04 04:00:22.022  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltann
+2025-11-04 04:00:22.026  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.wecp.medicalequipmentandtrackingsystem.exceptions.UserAlreadyExists: Username already exists]
+2025-11-04 04:00:26.393  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Registering user: Hiltannn
+2025-11-04 04:00:26.402  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.wecp.medicalequipmentandtrackingsystem.exceptions.UserAlreadyExists: Email already exists]
+2025-11-04 04:00:38.870  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hiltan
+2025-11-04 04:00:39.044  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login successful for username: Hiltan
+2025-11-04 04:00:39.201  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:00:39.203  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:00:39.209  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:00:39.233  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 04:00:39.233  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:00:39.257  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:01:37.315  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:01:37.326  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:01:47.419  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:01:47.429  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:01:47.440  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:01:47.444  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:01:47.456  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 04:01:47.456  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:01:51.427  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:01:51.437  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:01:55.750  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:01:55.767  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:01:55.767  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:01:55.785  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 04:01:55.785  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:01:55.792  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:02:19.080  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:02:19.098  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:02:19.093  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:02:19.110  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 04:02:19.112  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:02:19.149  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:02:19.559  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:02:19.567  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:02:45.748  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:02:45.749  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:02:45.761  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:02:45.813  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:02:45.822  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetched 1 maintenance records
+2025-11-04 04:02:45.823  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:02:47.801  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:02:47.810  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 8 hospitals
+2025-11-04 04:03:04.338  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Creating hospital: Customer
+2025-11-04 04:03:04.342 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Hospital creation failed: Hospital already exists.
+2025-11-04 04:03:37.694  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Creating hospital: Customer
+2025-11-04 04:03:37.717  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : Hospital created successfully with ID: 9
+2025-11-04 04:03:37.834  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:03:37.844  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:05:36.385  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:05:36.393  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:05:39.865  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:05:39.872  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:05:49.254  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : [633949e3-7299-48a6-8bb7-a7a27c020012] Request to add equipment: Water
+2025-11-04 04:05:49.263  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : [633949e3-7299-48a6-8bb7-a7a27c020012] Equipment 'Water' added successfully for hospital ID: 1
+2025-11-04 04:06:18.928  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:06:18.944  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:06:57.565  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : [409cd131-c2f6-43d6-80ec-2a4dbd385764] Fetching all equipments for hospital ID: 1
+2025-11-04 04:06:57.568  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : [409cd131-c2f6-43d6-80ec-2a4dbd385764] Retrieved 2 equipments for hospital ID: 1
+2025-11-04 04:07:59.877  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.service.MaintenanceService         : Creating maintenance for equipment ID: 2
+2025-11-04 04:07:59.887  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.service.MaintenanceService         : Maintenance created successfully with ID: 2
+2025-11-04 04:08:16.253  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : [5d53ae83-659a-4493-b415-9d98f62e0c9a] Fetching all equipments for hospital ID: 1
+2025-11-04 04:08:16.256  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : [5d53ae83-659a-4493-b415-9d98f62e0c9a] Retrieved 2 equipments for hospital ID: 1
+2025-11-04 04:08:22.401  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : [e91431ca-894f-42c8-9464-07eca82a60e3] Fetching all equipments for hospital ID: 2
+2025-11-04 04:08:22.404  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : [e91431ca-894f-42c8-9464-07eca82a60e3] Retrieved 1 equipments for hospital ID: 2
+2025-11-04 04:08:34.439  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Creating maintenance for equipment ID: 1
+2025-11-04 04:08:34.446  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Maintenance created successfully with ID: 3
+2025-11-04 04:08:40.079  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : [5a435281-c5a3-45aa-8883-ba770af6ae68] Fetching all equipments for hospital ID: 2
+2025-11-04 04:08:40.082  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : [5a435281-c5a3-45aa-8883-ba770af6ae68] Retrieved 1 equipments for hospital ID: 2
+2025-11-04 04:08:56.733  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Creating maintenance for equipment ID: 1
+2025-11-04 04:08:56.740  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Maintenance created successfully with ID: 4
+2025-11-04 04:09:36.345  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:09:36.354  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:09:40.833  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : [345c3f08-2c80-4566-9e96-8a0d58d3bd45] Fetching all equipments for hospital ID: 1
+2025-11-04 04:09:40.835  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.HospitalController      : [345c3f08-2c80-4566-9e96-8a0d58d3bd45] Retrieved 2 equipments for hospital ID: 1
+2025-11-04 04:09:44.844  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : [b7b8ad55-79ee-459e-836e-3af9f5006a37] Fetching all equipments for hospital ID: 2
+2025-11-04 04:09:44.847  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : [b7b8ad55-79ee-459e-836e-3af9f5006a37] Retrieved 1 equipments for hospital ID: 2
+2025-11-04 04:10:36.991  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:10:37.002  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:10:40.886  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:10:40.893  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:10:44.812  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:10:44.820  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:11:45.245  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hemanth
+2025-11-04 04:11:45.373  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Login failed for username: Hemanth
+2025-11-04 04:11:45.373 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : AuthenticationException: Bad credentials 
+2025-11-04 04:12:02.858  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hemanth
+2025-11-04 04:12:02.934  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.c.RegisterAndLoginController       : Login failed for username: Hemanth
+2025-11-04 04:12:02.934 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.c.RegisterAndLoginController       : AuthenticationException: Bad credentials 
+2025-11-04 04:12:33.007  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Registering user: Shobith
+2025-11-04 04:12:33.109  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : User registered successfully: Shobith
+2025-11-04 04:12:38.820  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shobith
+2025-11-04 04:12:38.900  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Login successful for username: Shobith
+2025-11-04 04:12:39.010  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:12:39.022  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:12:39.082  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:12:39.123  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:12:39.127  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:12:39.127  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:12:48.210  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:12:48.216  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:12:48.216  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:13:47.231  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 1
+2025-11-04 04:13:47.234  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 1
+2025-11-04 04:13:47.236  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 1
+2025-11-04 04:13:47.246  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 1
+2025-11-04 04:13:47.350  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:13:47.354  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:13:47.354  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:13:54.535  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 1
+2025-11-04 04:13:54.538  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 1
+2025-11-04 04:13:54.539  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 1
+2025-11-04 04:13:54.543  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 1
+2025-11-04 04:13:54.653  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:13:54.656  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:13:54.656  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:14:07.506  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 1
+2025-11-04 04:14:07.508  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 1
+2025-11-04 04:14:07.509  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 1
+2025-11-04 04:14:07.514  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 1
+2025-11-04 04:14:07.632  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:14:07.635  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:14:07.635  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:14:22.589  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 2
+2025-11-04 04:14:22.591  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 2
+2025-11-04 04:14:22.592  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 2
+2025-11-04 04:14:22.597  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 2
+2025-11-04 04:14:22.722  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:14:22.725  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:14:22.725  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:14:34.250  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 3
+2025-11-04 04:14:34.252  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 3
+2025-11-04 04:14:34.253  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 3
+2025-11-04 04:14:34.258  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 3
+2025-11-04 04:14:34.383  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:14:34.386  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:14:34.386  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:14:42.276  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetching maintenance with ID: 3
+2025-11-04 04:14:42.279  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Attempting to update maintenance with ID: 3
+2025-11-04 04:14:42.280  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Maintenance found. Updating details for ID: 3
+2025-11-04 04:14:42.285  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Maintenance updated successfully for ID: 3
+2025-11-04 04:14:42.359  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:14:42.362  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:14:42.362  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:18:35.005  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Registering user: Shreyas
+2025-11-04 04:18:35.088  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : User registered successfully: Shreyas
+2025-11-04 04:18:40.547  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shreyas
+2025-11-04 04:18:40.628  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login successful for username: Shreyas
+2025-11-04 04:18:40.751  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:18:40.760  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:18:40.761  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:18:40.782  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:18:40.783  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:18:40.821  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:18:44.627  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:19:03.127  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.SupplierController      : Updating order ID 1 with status 'Shipped'
+2025-11-04 04:19:03.253  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:19:07.782  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.SupplierController      : Updating order ID 1 with status 'Delivered'
+2025-11-04 04:19:07.848  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:19:51.637  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shobith
+2025-11-04 04:19:51.713  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.c.RegisterAndLoginController       : Login failed for username: Shobith
+2025-11-04 04:19:51.713 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.c.RegisterAndLoginController       : AuthenticationException: Bad credentials 
+2025-11-04 04:20:04.556  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shobith
+2025-11-04 04:20:04.635  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.c.RegisterAndLoginController       : Login successful for username: Shobith
+2025-11-04 04:20:04.764  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:20:04.769  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:20:04.801  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:20:04.802  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:20:04.807  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:20:04.807  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:20:16.192  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:20:16.195  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:20:16.195  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:20:25.845  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shreyas
+2025-11-04 04:20:25.924  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : Login successful for username: Shreyas
+2025-11-04 04:20:26.028  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:20:26.033  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:20:26.051  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:20:26.053  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:20:26.058  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:20:26.059  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:20:29.357  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:25:40.868  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hiltan
+2025-11-04 04:25:40.948  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login successful for username: Hiltan
+2025-11-04 04:25:41.082  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:25:41.088  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:25:41.136  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:25:41.138  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:25:41.142  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:25:41.143  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:25:53.371  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hiltannn
+2025-11-04 04:25:53.449  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login failed for username: Hiltannn
+2025-11-04 04:25:53.449 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : AuthenticationException: Bad credentials 
+2025-11-04 04:26:19.553  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] o.apache.coyote.http11.Http11Processor   : Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+
+java.lang.IllegalArgumentException: Invalid character found in method name [0x160x030x010x000xee0x010x000x000xea0x030x03I0x060xb20xf90xbc0x99i0xc0Y0xfb0xf80xbae-0x83Ud]0x0e0x8d0xb7b80xb4g0xc60xdd9dZ8f ]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:407) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:263) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:928) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1794) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-9.0.82.jar:9.0.82]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+
+2025-11-04 04:26:24.478  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Registering user: Supplier
+2025-11-04 04:26:24.559  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : User registered successfully: Supplier
+2025-11-04 04:26:36.656  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Supplier
+2025-11-04 04:26:36.735  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.c.RegisterAndLoginController       : Login successful for username: Supplier
+2025-11-04 04:26:36.809  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:26:36.815  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:26:36.868  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:26:36.868  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:26:36.875  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:26:36.875  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:26:41.126  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:26:49.806  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.SupplierController      : Updating order ID 2 with status 'Shipped'
+2025-11-04 04:26:49.923  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:27:34.241  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:28:11.175  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:30:45.313  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:32:40.061  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:32:49.189  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Hiltannn
+2025-11-04 04:32:49.267  WARN 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : Login failed for username: Hiltannn
+2025-11-04 04:32:49.267 ERROR 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.c.RegisterAndLoginController       : AuthenticationException: Bad credentials 
+2025-11-04 04:32:56.129  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Meghana
+2025-11-04 04:32:56.218  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.c.RegisterAndLoginController       : Login successful for username: Meghana
+2025-11-04 04:32:56.321  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:32:56.327  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:32:56.330  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:32:56.342  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:32:56.346  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:32:56.346  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:32:59.763  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:32:59.770  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:33:29.521  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Shreyas
+2025-11-04 04:33:29.599  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.c.RegisterAndLoginController       : Login successful for username: Shreyas
+2025-11-04 04:33:29.717  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-4] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-04 04:33:29.717  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-04 04:33:29.724  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-3] c.w.m.controller.HospitalController      : Fetched 9 hospitals
+2025-11-04 04:33:29.731  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Fetching all maintenance records
+2025-11-04 04:33:29.734  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : Fetched 4 maintenance records
+2025-11-04 04:33:29.734  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.service.MaintenanceService         : All the maintenances are retrieved successfully!
+2025-11-04 04:33:31.906  INFO 13298 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders

@@ -4,7 +4,8 @@
  
 /* Full-page wrapper with background image */
 .request-equipment-wrapper {
-  background: url('/assets/request_equipment/photo-1579165466991-467135ad3110.png') center/cover no-repeat;
+ // background: url('/assets/request_equipment/photo-1579165466991-467135ad3110.png') center/cover no-repeat;
+  background: url('/assets/sched.jpg') center/cover no-repeat;
   position: relative;
   width: 100%;
   min-height: 100vh;
@@ -15,15 +16,15 @@
 }
  
 /* Dark overlay for better contrast */
-.bg-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.4);
-  z-index: 1;
-}
+// .bg-overlay {
+//   position: absolute;
+//   top: 0;
+//   left: 0;
+//   width: 100%;
+//   height: 100%;
+//   background: rgba(0, 0, 0, 0.4);
+//   z-index: 1;
+// }
  
 /* Glass card styling */
 .glass-card {

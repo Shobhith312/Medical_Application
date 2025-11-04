@@ -82,6 +82,11 @@
           </tr>
         </tbody>
       </table>
+      
+<div *ngIf="paginatedHospitals.length === 0" class="text-center text-danger fw-semibold mt-3">
+  No records found.
+</div>
+
     </div>
  
     <!-- Pagination -->

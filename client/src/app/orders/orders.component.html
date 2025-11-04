@@ -1,5 +1,5 @@
 <div class="manage-orders-container d-flex justify-content-center align-items-center vh-100"
-     style="background: url('assets/order1.jpg') center/cover no-repeat; position: relative;">
+     style="background: url('assets/sched.jpg') center/cover no-repeat; position: relative;">
 
   <div class="bg-overlay"></div>
 
@@ -34,6 +34,13 @@
           </tr>
         </thead>
         <tbody>
+          
+          <tr *ngIf="filteredOrders.length === 0">
+            <td colspan="7" class="text-center text-muted py-3">
+              No records found
+            </td>
+          </tr>
+
           <tr *ngFor="let order of filteredOrders | paginate: { itemsPerPage: 4, currentPage: page }; let i = index">
             <td>{{ i + 1 }}</td>
             <td style="text-align: 6px;">{{ order.orderDate | date: 'dd-MMM-yyyy' }}</td>
@@ -58,7 +65,7 @@
               <div class="small text-muted"><strong>Location:</strong> {{ order.hospitalLocation }}</div>
             </td>
             <td class="text-center">
-              <button class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1" (click)="edit(order)">
+              <button class="btn btn-sm btn-outline-success rounded-pill px-3 py-1" (click)="edit(order)">
                 Update
               </button>
             </td>
